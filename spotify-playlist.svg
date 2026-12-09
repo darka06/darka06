@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="176" viewBox="0 0 480 176">
-  <rect width="480" height="176" rx="6" fill="#0d1117"/>
-  <circle cx="24" cy="24" r="13" fill="#1ed760"/>
-  <path d="M17 21c5-2 10-1 14 2M18 25c4-1 8 0 11 2M19 29c3-1 6 0 8 1" fill="none" stroke="#0d1117" stroke-width="1.5" stroke-linecap="round"/>
-  <text x="46" y="29" fill="#e6edf3" font-family="Arial,sans-serif" font-size="16" font-weight="700">David Kushner Mix</text>
-  <text x="455" y="28" fill="#8b949e" font-family="Arial,sans-serif" font-size="10" text-anchor="end">SPOTIFY · PLAYLIST</text>
-  <path d="M16 43H464" stroke="#30363d"/>
-  <text x="18" y="65" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">Daylight</text>
-  <text x="460" y="65" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" text-anchor="end">David Kushner</text>
-  <path d="M16 75H464" stroke="#21262d"/>
-  <text x="18" y="97" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">Sailor Song</text>
-  <text x="460" y="97" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Gigi Perez</text>
-  <path d="M16 107H464" stroke="#21262d"/>
-  <text x="18" y="129" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">Atlantis</text>
-  <text x="460" y="129" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Seafret</text>
-  <path d="M16 139H464" stroke="#21262d"/>
-  <text x="18" y="161" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">lovely (with Khalid)</text>
-  <text x="460" y="161" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Billie Eilish · Khalid</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="236" viewBox="0 0 480 236" role="img" aria-label="Tus canciones más escuchadas en Spotify 2026">
+  <rect width="480" height="236" rx="8" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="479" height="235" rx="8" fill="none" stroke="#30363d"/>
+  <circle cx="25" cy="25" r="13" fill="#1ed760"/>
+  <path d="M18 22c5-2 10-1 14 2M19 26c4-1 8 0 11 2M20 30c3-1 6 0 8 1" fill="none" stroke="#0d1117" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="47" y="22" fill="#e6edf3" font-family="Arial,sans-serif" font-size="14" font-weight="700">TUS MÁS ESCUCHADAS</text>
+  <text x="47" y="38" fill="#8b949e" font-family="Arial,sans-serif" font-size="10">SPOTIFY · 2026 · TOP SONGS MIX</text>
+  <text x="459" y="29" fill="#8b949e" font-family="Arial,sans-serif" font-size="10" text-anchor="end">ABRIR PLAYLIST ↗</text>
+  <path d="M16 50H464" stroke="#30363d"/>
+  <g font-family="Arial,sans-serif">
+    <text x="20" y="75" fill="#8b949e" font-size="11">01</text><text x="48" y="75" fill="#e6edf3" font-size="13" font-weight="600">Monster</text><text x="460" y="75" fill="#8b949e" font-size="11" text-anchor="end">Skillet</text>
+    <path d="M16 86H464" stroke="#21262d"/>
+    <text x="20" y="111" fill="#8b949e" font-size="11">02</text><text x="48" y="111" fill="#e6edf3" font-size="13" font-weight="600">Animal I Have Become</text><text x="460" y="111" fill="#8b949e" font-size="11" text-anchor="end">Three Days Grace</text>
+    <path d="M16 122H464" stroke="#21262d"/>
+    <text x="20" y="147" fill="#8b949e" font-size="11">03</text><text x="48" y="147" fill="#e6edf3" font-size="13" font-weight="600">DANCING FUNK</text><text x="460" y="147" fill="#8b949e" font-size="11" text-anchor="end">DJ Javi26 · Zyas</text>
+    <path d="M16 158H464" stroke="#21262d"/>
+    <text x="20" y="183" fill="#8b949e" font-size="11">04</text><text x="48" y="183" fill="#e6edf3" font-size="13" font-weight="600">Gangsta's Paradise</text><text x="460" y="183" fill="#8b949e" font-size="11" text-anchor="end">Coolio · L.V.</text>
+    <path d="M16 194H464" stroke="#21262d"/>
+    <text x="20" y="219" fill="#8b949e" font-size="11">05</text><text x="48" y="219" fill="#e6edf3" font-size="13" font-weight="600">Blinding Lights</text><text x="460" y="219" fill="#8b949e" font-size="11" text-anchor="end">The Weeknd</text>
+  </g>
 </svg>
