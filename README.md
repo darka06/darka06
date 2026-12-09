@@ -17,11 +17,6 @@
 
 [Abrir playlist completa en Spotify](https://open.spotify.com/playlist/37i9dQZEVXgvuLLK4005a0)
 
-<a href="https://github.com/sponsors/darka06"><img width="49%" alt="GitHub sponsors, currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg"></a><a href="https://github.com/darka06?tab=achievements"><img width="49%" alt="GitHub achievements" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg"></a>
-<br clear="both">
-
-<img width="100%" alt="Splatoon activity" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.splatoon.svg">
-
 <img width="100%" alt="Featured public repositories" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg">
 
 <sub>Public metrics generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
