@@ -40,19 +40,3 @@ jobs:
           filename: metrics.stars.svg
           base: ""
           plugin_stars: yes
-      - name: Achievements
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.achievements.svg
-          base: ""
-          plugin_achievements: yes
-      - name: Recent activity
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.activity.svg
-          base: ""
-          plugin_activity: yes
