@@ -7,7 +7,6 @@
 <a href="#"><img width="49%" alt="GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg"></a><a href="#"><img width="49%" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg"></a>
 <br clear="both">
 
-<h2 align="right">Jujutsu Kaisen</h2>
 <img align="right" width="24%" alt="GIF de Jujutsu Kaisen" src="https://media2.giphy.com/media/QSwBid1bso4h5ePFnN/giphy.gif">
 
 ## Spotify · Tus canciones más escuchadas 2026
