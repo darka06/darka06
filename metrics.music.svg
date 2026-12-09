@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="90" viewBox="0 0 480 90">
-  <rect width="480" height="90" rx="5" fill="#0d1117"/>
-  <path d="M16 15h4v14h-4zM23 15h3v14h-3zM30 15h4v14h-4z" fill="#1ed760"/>
-  <text x="44" y="27" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="16">Spotify playlist</text>
-  <text x="16" y="55" fill="#8b949e" font-family="Arial,sans-serif" font-size="13">Vista previa de canciones no disponible con el generador actual.</text>
-  <text x="16" y="76" fill="#1ed760" font-family="Arial,sans-serif" font-size="13">Abrir playlist pública →</text>
-</svg>
