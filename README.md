@@ -5,16 +5,13 @@
 >
 > *The panels below refresh daily with public GitHub data.*
 
-<p>
-  <img align="left" width="390" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.isocalendar.svg" alt="darka06 contribution calendar">
-  <img align="right" width="390" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.languages.svg" alt="darka06 languages">
-</p>
+[<img align="left" width="390" alt="darka06 full GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
+[<img align="right" width="390" alt="Media, sponsors, achievements and Splatoon setup status" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.extra-panels.svg">](#)
+
 <br clear="both">
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg" alt="darka06 public repositories">
-</p>
-
 <hr>
+
+[<img width="100%" alt="darka06 featured public repositories" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg">](#)
 
 <sub>Generated for <a href="https://github.com/darka06">@darka06</a> with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
