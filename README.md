@@ -2,10 +2,10 @@
 > - [x] [inventario](https://github.com/darka06/inventario) — JavaScript inventory app\
 > - [x] [roadmap-retos-programacion](https://github.com/darka06/roadmap-retos-programacion) — programming practice roadmap
 >
-> *The panels below refresh daily with public GitHub data. Media and Splatoon panels activate when their external accounts are connected.*
+> *The panels below refresh daily with public GitHub data. Steam game history appears when the account and API key are connected.*
 
 [<img align="left" width="390" alt="darka06 GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
-[<img align="right" width="390" alt="Media panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
+[<img align="right" width="390" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
 [<img align="right" width="390" height="80" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
 
 [<img align="left" width="390" alt="GitHub sponsors and sponsorships" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](https://github.com/sponsors/darka06)
