@@ -55,6 +55,7 @@ jobs:
           plugin_steam_user: ${{ vars.STEAM_USER }}
           plugin_steam_sections: player, most-played
           plugin_steam_games_limit: 5
+          plugin_steam_playtime_threshold: 0
           plugin_steam_recent_games_limit: 0
           plugin_steam_achievements_limit: 0
       - name: Achievements
