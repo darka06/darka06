@@ -8,8 +8,8 @@
 [<img align="right" width="390" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
 [<img align="right" width="390" height="80" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
 
-[<img align="left" width="390" alt="GitHub sponsors and sponsorships" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](https://github.com/sponsors/darka06)
-[<img align="right" width="390" alt="GitHub achievements" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](#)
+[<img align="left" width="390" alt="GitHub sponsors: currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](https://github.com/sponsors/darka06)
+[<img align="right" width="390" alt="GitHub achievements: currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](https://github.com/darka06?tab=achievements)
 
 [<img width="100%" height="1" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
 
