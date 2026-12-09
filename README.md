@@ -9,7 +9,7 @@
 
 ## Spotify · Tus canciones más escuchadas 2026
 
-<a href="https://open.spotify.com/playlist/37i9dQZEVXgvuLLK4005a0"><img align="right" width="25%" alt="Portada del mix personalizado de Spotify 2026" src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/wrapped26-6cHxZbnHB7ybZK4LU7uzYg/yts/es"></a>
+<img align="right" width="25%" alt="Ilustración de Satoru Gojo" src="assets/go.jpg">
 
 <a href="https://open.spotify.com/track/2UREu1Y8CO4jXkbvqAtP7g"><img src="https://i.scdn.co/image/ab67616d0000b27389f8d16ffe15fccfa0a7e31d" width="48" height="48" align="middle" alt="Carátula de Monster"></a> &nbsp; <strong>01</strong> &nbsp; <a href="https://open.spotify.com/track/2UREu1Y8CO4jXkbvqAtP7g"><strong>Monster</strong></a> <sub>— Skillet</sub><br>
 <a href="https://open.spotify.com/track/56sk7jBpZV0CD31G9hEU3b"><img src="https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37" width="48" height="48" align="middle" alt="Carátula de Animal I Have Become"></a> &nbsp; <strong>02</strong> &nbsp; <a href="https://open.spotify.com/track/56sk7jBpZV0CD31G9hEU3b"><strong>Animal I Have Become</strong></a> <sub>— Three Days Grace</sub><br>
