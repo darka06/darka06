@@ -44,3 +44,26 @@ jobs:
           plugin_repositories: yes
           plugin_repositories_featured: darka06/inventario,darka06/roadmap-retos-programacion
           plugin_repositories_order: featured
+      - name: Achievements
+        if: ${{ success() || failure() }}
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.achievements.svg
+          base: ""
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_fortune: yes
+      - name: Sponsors
+        if: ${{ success() || failure() }}
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.sponsors.svg
+          base: ""
+          plugin_sponsors: yes
+          plugin_sponsors_past: yes
+          plugin_sponsorships: yes
+          plugin_sponsorships_sections: amount
