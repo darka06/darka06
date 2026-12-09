@@ -15,31 +15,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Isometric contribution calendar
+      - name: General profile
         uses: lowlighter/metrics@latest
         with:
           user: darka06
           token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.isocalendar.svg
-          base: ""
+          filename: metrics.general.svg
+          base: header
+          base_indepth: yes
+          config_order: base.header, isocalendar, languages, notable, discussions, topics
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-      - name: Languages
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.languages.svg
-          base: ""
           plugin_languages: yes
-      - name: Starred repositories
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.stars.svg
-          base: ""
-          plugin_stars: yes
+          plugin_languages_details: lines, bytes-size, percentage
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_indepth: yes
+          plugin_languages_limit: 6
+          plugin_topics: yes
+          plugin_topics_limit: 0
+          plugin_topics_mode: icons
+          plugin_notable: yes
+          plugin_discussions: yes
       - name: Public repositories
         uses: lowlighter/metrics@latest
         with:
