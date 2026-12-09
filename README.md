@@ -7,7 +7,7 @@
 [<img align="left" width="390" alt="darka06 GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
 [<img align="right" width="390" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
 [<img align="right" width="390" height="80" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
-[<img align="right" width="390" alt="Spotify playlist" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.music.svg?v=20261209">](https://open.spotify.com/playlist/37i9dQZF1EIWJBHZenVfvn)
+[<img align="right" width="390" alt="Spotify playlist" src="https://raw.githubusercontent.com/darka06/darka06/main/spotify-playlist.svg">](https://open.spotify.com/playlist/37i9dQZF1EIWJBHZenVfvn)
 
 [<img align="left" width="390" alt="GitHub sponsors: currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](https://github.com/sponsors/darka06)
 [<img align="right" width="390" alt="GitHub achievements: currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](https://github.com/darka06?tab=achievements)
