@@ -4,8 +4,7 @@
 >
 > *Public GitHub and Steam panels refresh daily. Spotify shows five tracks from my personalized 2026 mix.*
 
-<a href="#"><img align="left" width="49%" alt="GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg"></a>
-<a href="#"><img align="right" width="49%" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg"></a>
+<a href="#"><img align="left" width="49%" alt="GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg"></a><a href="#"><img align="right" width="49%" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg"></a>
 <br clear="both">
 
 ## Spotify · Tus canciones más escuchadas 2026
@@ -18,8 +17,7 @@
 
 [Abrir playlist completa en Spotify](https://open.spotify.com/playlist/37i9dQZEVXgvuLLK4005a0)
 
-<a href="https://github.com/sponsors/darka06"><img align="left" width="49%" alt="GitHub sponsors, currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg"></a>
-<a href="https://github.com/darka06?tab=achievements"><img align="right" width="49%" alt="GitHub achievements" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg"></a>
+<a href="https://github.com/sponsors/darka06"><img align="left" width="49%" alt="GitHub sponsors, currently unavailable" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg"></a><a href="https://github.com/darka06?tab=achievements"><img align="right" width="49%" alt="GitHub achievements" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg"></a>
 <br clear="both">
 
 <img width="100%" alt="Splatoon activity" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.splatoon.svg">
