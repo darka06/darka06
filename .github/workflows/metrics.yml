@@ -1,0 +1,58 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Isometric contribution calendar
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.isocalendar.svg
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+      - name: Languages
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.languages.svg
+          base: ""
+          plugin_languages: yes
+      - name: Starred repositories
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.stars.svg
+          base: ""
+          plugin_stars: yes
+      - name: Achievements
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.achievements.svg
+          base: ""
+          plugin_achievements: yes
+      - name: Recent activity
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.activity.svg
+          base: ""
+          plugin_activity: yes
