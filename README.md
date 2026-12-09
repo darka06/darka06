@@ -1,21 +1,20 @@
-> Want to explore my projects?
+> Want to explore my public projects?\
+> - [x] [inventario](https://github.com/darka06/inventario) — JavaScript inventory app\
+> - [x] [roadmap-retos-programacion](https://github.com/darka06/roadmap-retos-programacion) — programming practice roadmap
 >
-> - [x] [inventario](https://github.com/darka06/inventario) — public JavaScript project
-> - [x] [roadmap-retos-programacion](https://github.com/darka06/roadmap-retos-programacion) — forked programming practice roadmap
->
-> *The panels below refresh daily with public GitHub data.*
+> *The panels below refresh daily with public GitHub data. Media and Splatoon panels activate when their external accounts are connected.*
 
 [<img align="left" width="390" alt="darka06 GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
 [<img align="right" width="390" alt="Media panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
-[<img align="right" width="390" height="80" alt="Public metrics update notice" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
-[<img align="left" width="390" alt="GitHub Sponsors panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](#)
-[<img align="right" width="390" alt="Achievements panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](#)
-[<img align="left" width="390" alt="Splatoon panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.splatoon.svg">](#)
+[<img align="right" width="390" height="80" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
 
-<br clear="both">
+[<img align="left" width="390" alt="GitHub sponsors and sponsorships" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](https://github.com/sponsors/darka06)
+[<img align="right" width="390" alt="GitHub achievements" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](#)
 
-<hr>
+[<img width="100%" height="1" alt="Metrics layout spacer" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
 
-[<img width="100%" alt="darka06 featured public repositories" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg">](#)
+[<img width="100%" alt="Splatoon activity" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.splatoon.svg">](#)
 
-<sub>Generated for <a href="https://github.com/darka06">@darka06</a> with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
+[<img width="100%" alt="Featured public repositories" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg">](#)
+
+<sub>Generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
