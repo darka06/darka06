@@ -1,4 +1,4 @@
-<p align="center"><img width="75%" alt="GIF de Jujutsu Kaisen" src="https://media2.giphy.com/media/QSwBid1bso4h5ePFnN/giphy.gif"></p>
+<p align="center"><img width="85%" alt="GIF de Jujutsu Kaisen" src="https://media2.giphy.com/media/QSwBid1bso4h5ePFnN/giphy.gif"></p>
 
 > **Projects**
 > - [inventario](https://github.com/darka06/inventario) — JavaScript inventory app
