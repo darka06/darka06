@@ -2,7 +2,7 @@
 > - [x] [inventario](https://github.com/darka06/inventario) — JavaScript inventory app\
 > - [x] [roadmap-retos-programacion](https://github.com/darka06/roadmap-retos-programacion) — programming practice roadmap
 >
-> *The panels below refresh daily with public GitHub data. Steam displays my public profile and most-played games.*
+> *GitHub panels refresh daily. Steam shows my public profile and most-played games; Spotify shows a snapshot from my David Kushner Mix.*
 
 [<img align="left" width="390" alt="darka06 GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
 [<img align="right" width="390" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
