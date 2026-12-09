@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main, master]
 
 permissions:
   contents: write
@@ -44,6 +42,24 @@ jobs:
           plugin_repositories: yes
           plugin_repositories_featured: darka06/inventario,darka06/roadmap-retos-programacion
           plugin_repositories_order: featured
+      - name: Media
+        if: ${{ (success() || failure()) && (vars.ANILIST_USERNAME != '' || vars.SPOTIFY_PLAYLIST != '') }}
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.medias.svg
+          base: ""
+          config_order: anilist, music
+          plugin_anilist: ${{ vars.ANILIST_USERNAME != '' && 'yes' || 'no' }}
+          plugin_anilist_user: ${{ vars.ANILIST_USERNAME }}
+          plugin_anilist_medias: anime
+          plugin_anilist_sections: favorites, characters
+          plugin_anilist_limit: 2
+          plugin_anilist_limit_characters: 22
+          plugin_music: ${{ vars.SPOTIFY_PLAYLIST != '' && 'yes' || 'no' }}
+          plugin_music_playlist: ${{ vars.SPOTIFY_PLAYLIST }}
+          plugin_music_limit: 9
       - name: Achievements
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
@@ -67,3 +83,17 @@ jobs:
           plugin_sponsors_past: yes
           plugin_sponsorships: yes
           plugin_sponsorships_sections: amount
+      - name: Splatoon
+        if: ${{ (success() || failure()) && vars.SPLATOON_ENABLED == 'true' }}
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.splatoon.svg
+          base: ""
+          plugin_splatoon: yes
+          plugin_splatoon_token: ${{ secrets.SPLATOON_TOKEN }}
+          plugin_splatoon_statink: yes
+          plugin_splatoon_statink_token: ${{ secrets.SPLATOON_STATINK_TOKEN }}
+          plugin_splatoon_sections: salmon-run
+          plugin_splatoon_salmon_limit: 2
