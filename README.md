@@ -16,6 +16,5 @@
 <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b"><img src="https://i.scdn.co/image/ab67616d0000b2738863bc11d2aa12b54f5aeb36" width="48" height="48" align="middle" alt="Carátula de Blinding Lights"></a> &nbsp; <strong>05</strong> &nbsp; <a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b"><strong>Blinding Lights</strong></a> <sub>— The Weeknd</sub><br>
 [Abrir playlist completa en Spotify](https://open.spotify.com/playlist/37i9dQZEVXgvuLLK4005a0)
 
-<img width="49%" alt="Featured public repositories" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.repositories.svg">
 
 <sub>Public metrics generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
