@@ -1,3 +1,5 @@
+<p align="center"><img width="100%" alt="GIF de Jujutsu Kaisen" src="https://media2.giphy.com/media/QSwBid1bso4h5ePFnN/giphy.gif"></p>
+
 > **Projects**
 > - [inventario](https://github.com/darka06/inventario) — JavaScript inventory app
 > - [roadmap-retos-programacion](https://github.com/darka06/roadmap-retos-programacion) — programming practice roadmap
@@ -7,7 +9,7 @@
 <a href="#"><img width="49%" alt="GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg"></a><a href="#"><img width="49%" alt="Steam profile and most-played games" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg"></a>
 <br clear="both">
 
-<img align="right" width="24%" alt="GIF de Jujutsu Kaisen" src="https://media2.giphy.com/media/QSwBid1bso4h5ePFnN/giphy.gif">
+
 
 ## Spotify · Tus canciones más escuchadas 2026
 
