@@ -5,8 +5,12 @@
 >
 > *The panels below refresh daily with public GitHub data.*
 
-[<img align="left" width="390" alt="darka06 full GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
-[<img align="right" width="390" alt="Media, sponsors, achievements and Splatoon setup status" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.extra-panels.svg">](#)
+[<img align="left" width="390" alt="darka06 GitHub metrics" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.general.svg">](#)
+[<img align="right" width="390" alt="Media panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.medias.svg">](#)
+[<img align="right" width="390" height="80" alt="Public metrics update notice" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.spacer.svg">](#)
+[<img align="left" width="390" alt="GitHub Sponsors panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.sponsors.svg">](#)
+[<img align="right" width="390" alt="Achievements panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.achievements.svg">](#)
+[<img align="left" width="390" alt="Splatoon panel" src="https://raw.githubusercontent.com/darka06/darka06/main/metrics.splatoon.svg">](#)
 
 <br clear="both">
 
