@@ -40,3 +40,13 @@ jobs:
           filename: metrics.stars.svg
           base: ""
           plugin_stars: yes
+      - name: Public repositories
+        uses: lowlighter/metrics@latest
+        with:
+          user: darka06
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.repositories.svg
+          base: ""
+          plugin_repositories: yes
+          plugin_repositories_featured: darka06/inventario,darka06/roadmap-retos-programacion
+          plugin_repositories_order: featured
