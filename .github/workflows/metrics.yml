@@ -58,29 +58,6 @@ jobs:
           plugin_steam_playtime_threshold: 0
           plugin_steam_recent_games_limit: 0
           plugin_steam_achievements_limit: 0
-      - name: Achievements
-        if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.achievements.svg
-          base: ""
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_fortune: yes
-      - name: Sponsors
-        if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
-        with:
-          user: darka06
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.sponsors.svg
-          base: ""
-          plugin_sponsors: yes
-          plugin_sponsors_past: yes
-          plugin_sponsorships: yes
-          plugin_sponsorships_sections: amount
       - name: Splatoon
         if: ${{ (success() || failure()) && vars.SPLATOON_ENABLED == 'true' }}
         uses: lowlighter/metrics@latest
