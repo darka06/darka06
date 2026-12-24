@@ -9,7 +9,7 @@
             <section>
                 <h1 class="field">
                     <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCACUAJQDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABQADBAYHAQII/8QAQRAAAQMDAQUGAgcHAwMFAAAAAQIDBAAFESEGEhMxQRQiUWFxgZGhBxUjMkKx8DNDUmKCwdEk4fEXJXJUY5KTov/EABgBAAMBAQAAAAAAAAAAAAAAAAABAgME/8QAHxEBAQEAAgMBAAMAAAAAAAAAAAERAjEDIUFREjJh/9oADAMBAAIRAxEAPwDH2n0l0EkADoMZqfIufCZKkDca6JxqahmEVOb0c5A/EKizGVE/aKO4OtbpQ+L2iQXnDhHgeftUzLj6DkZQBolQ8SBjPnmnoUVktuZbLjhGmuMHxqUpuOxbWoxUC/vb5UBSNy8PyH8KIAbGmAnPpQB7jOKw44SPIYopKkNFRycI8M86EyFrcyB3B60B0BtIwdfDypp+Rup3SkOA8yfCu4CWfvHNMSXBnKO+N3rigOOyBuAkkHkB5UmWnrhKaYhR3XpCz9k22MlR8sa5qRa7RdryoN2m2zZhP/po6nMe4GK0/wCj3ZHaXYvaNi4TIcaLcXWy0ww+4FrAXoVndzjTyrK88OAN52Kvlv2chwewIDqgXH1FSO4T4nwAxy8T5Vc/oytsxu5rU2qHHjx2VvvFtJAdwEYb9tfjRfbKPfWGmg4zFbW4kkxGHCEKx4FWcf8AFUm3TLp/3gLYdhuvNb6QokAN4wvGmDp4Vh/Zp0ozlzfj3cXBPcdEhbh3T9zKzprp4fKpd1Al9sukVQMh7RxrdIXr4EDByc596CXEK31tryGw6seuD/vU2FOXb+44AWzqCRqg+R6VrJsxnb7QXoj8da4SAnO8OMMdenXpn45qHJlKSvKyVtpyjOMA6Yq7bT/V31WxcLcy/GkPbzjmHd9DrhOCde+NSTWduqC1bykkICe6nX8z8felJZVWm+GeAMcjrmljdQK4rKtTnwxSwQO7z5a1SXNwnWlTiW1Ed3OKVMl9hy3oYzw/epEl2PIbCkJBcOvOnUtKI4YaxjXlmm1wS6c5czzGgFaaEVTrykkNpDZHnqaioCg5vLVpUt5lbJyUuEnTxrvYSobxJGemaNAW8olRUgD3qGts5560fRbw2rocA6Z61GdhY669aL0AQtEnlUm3N9nnx5BaC+G4DggHPXHyPwqe3D3jjIopDtZWscMEr6YrM2n/AEVB9MCe9EucpciXhxwcQBGBoNK9XcTLbde1tyC7cVZ0ccBXnSmtldiNpLaWp0Q2ocQZS3Lfx8hj86usODtgJbUpaNloscH7QtxStZHUDKjrgGubyNIzeJeJ0eVc13xXaX5WGi88S4tpPPAH4Rr8qrc25zJUgWy2sEOyCWgpXINnQknwA6nwrdtrLFBuDaJJjtNzQod5IG5r4+OnSqPbLSuJcLjO+r+1PtBLMdlpOSSsbxOAPAAAedKHWZXbZVAvFksUbecmOrHG1yMb/MH+VIxkaZyK97fwW7ZeezMAFtCe8RySTqUZ648f8VdLFbJrE5+ddFEXO4O4bhtgHXP3HXPwoBOoGvIdarW3MN1/aHsxkiTMcJyQMBGOeB5V0eO/GVDNhpsRxhy33JPEhqOhxq2fEVW9vtnTs3dFsIUpUd0cRhw6h1J8/LljmOtNWuaI8xe/9l3iP/DHT9flmtCuclnaDYObFkBsyIrfaI7g6KHQeoyCP7YrSkx1AwMdMUkJyc9BTqEjhZyRkZ16/wC1Px2eIzu/yk++DUg0krSMJ5UqkOMKChr0pUBrSIbiu7osip0O0PyBvKbC8dOdeUHhvEZ0xRzZyZutLTuZBpapW5ts4aVgqYQRzTnWg64Y6Ae1Xa4cI757M2D4ihDqRxM7iBpS0YrQhHOmnvXoW4k6pPxq1xmgoDujn4VZNntn/rGSgv5bjA68Id8/HSneZyM7Zt6RoUe+M1Y9m7c2zJQ8UhZGjSTyK+nw/QNabKs1giOAOJQ2B04i1n3zUtFws9ub/wBKweXLeK6x5eRU4I9ltt2LfGei2jv8iUkuD1WofrwFFXpn1XGKrk7xMct4BtpHtpn4Zqr33atJSeC1w9MZLmlUu8XFpUN2XeZC22CPsmmgC66fAAkAetZ6eNYsc8XNma/xhwvwqU2CfNfqUYwOeAKom015EW7y7bFQzNnk77xAwzHbxycP33Vnw5ZJprYec39ScKFHkoRgryZY31nx1A69fzoVIukZUwwLXCi5/aSjxy6hIz9913AKj/7Y5604dA4m0ch3aQvIaddfbZIacCiER2vFHI5XyHrp4h65MJtrcue+9HEyUyd3hj9kBpuI15+fU48qtb1pgQorilurL8twPypTidziYGAANMIA5DXGup51nG121BlPOsx2mmmEpCEtJOdPM/r+9VqcZ9NjNtENfjA5450Vtjjqo8iO2crcbKAQeWf0KhSe8eWFuDlT9rUGpJURgNqyfQakfDNdHDpnQVQSG0YOVn72vwpyPhJydfLxpyendmu6fiOvvTJIAoDw+panSc0qbUs5pUtGN8VFwGiBRjZiOnszm+Nc6fOq4Ji3F5CV6VMh3RUVOOWdelIxa9ReGOXM0MnRcNMYHSnXLsZm4MN//Zzrj8wnHdOR0pA63HSloEDprWjxI8i3WaFhTi5jpBCTz8/lmqVsQyq7bR26OUkozvueAArUtq7nGtMR2Q+Bx207gz/asOf4uMe+kpb0OdhyRvu8/szjFUQ7SzmkFBfWUH+aiF0duO0VzdMKM9KdWdSgaA+HhRyy/RO9LWh7aG4NQ2DqWWe+6fLOoHzpyST2Lb8UGRd5011DTImSHCcJbZG+onyHWrbB+i/ai5x+0SFxozjoH2L6l8XH841wfKtl2W2d2b2Vij6uiIQcd593V1Xr+utRdrNvIVrirbhKbLuOfQUrfw5/qno2TmW63otr97tts3xuKEZpbrrnqTgVJZ+pNm2GizHbcdb76XHlcQ738fhnTTIOKzSVtTIuc5x0yNxoEkqJ50Lul3duS2ocTffkOObgxqNcY/vTktp3BbbvbGTeJi2A+XHCdVaf4FVB5xtOEgBwnPPHvTd3tarY8UvzEcVepbbGSBnAoc9JJZDTLKG0E5Ufvlzwz4ennWs4MrXp99vinGXD1IOAPepFnbzJwdEHnrnQ+dDUd5e6VLAOTjworZXsPNE8yAAK26ShXxstXBaSOmvr1oYpXTxqw7ax1CWhTY1Cdfeq2yrOVA6oHOpM4qO4o5DZpU9uB8lwLWnJ5UqPQbRariiapDTzsx7J0CYbS0Dw1OtTpuzk50hxkwxnkExG8/AEn4CmWo7HDHYbcSsnOja15xz75Pp0o9GaujgHBjuxwU6YlgnHoBpU6YMzEjsLDN0aaJTzcEcoJPyPyqfMg2xmOiR2CShhfc4jzriEZ9MeOKttklOW5odrluSc/u97iEe5qBtBtNa5USQytU1wLC0OMKSChehxn3xUWjBf6HYKI7NzvbzLSELUI7BaKyCBqs6+eB/TUjaaGb9cA1IJdjMkuOp6a8gemKK7JNC3/RpbhCZLp4RKU5GuScGpTUNmxbMONoBy2QhxR/eKJAyPLJ08sVz8u2kmKLtTfYFgt7SYjqGmgNwMtgII9unPpVDe22nurKo8Zzh/xOHGPc6UG27l8TaOW62SktgAfn/igdnhu3KcwzIUtwOugYJzzq+MGj8/bG4SEL4ktoA6Y4m/+WlU25TXZSyS8XRnVIBFXOXsm4466ob/AAGWy457nTHtVemxWIYO4Bufc8qviL0Hsy46txLjKABz6aedGI5aDbjttU2HEDBc5bgPUD2xnzqsPEFzTFELe+pg7yCR4+flWjM69aSO882sLOo3uvv1oW/b1JyToBVqZcU80SwgOgDPDCtwjqdKB3F1Us98ADokcqqcqVBEAFwgYwefnRm1RCl7jt4yjBB96GyWFNSQrd7h6VZdlksuyEMvEHfwSPDUVp80gfbiRmW20j74aQFeuKrC04b08Kn3qUmbcn5DeralkJPl0+WKhoIA751qAUd8soKdzf1zmlXhSVZ7ydaVI31NdOE4wX24rJjrOWlOOkggaaIBxQSNbZjy1hmRHj50HEVjPluA/nUZUhu3L7Mwc57isAk9NKFvXFiLJdUhbiHBnA3c5x08qwbJNyauUJJblK7KhOqVE6HHMgc8YNQ2XIcpngPvONAZy+2kHXHPB18KBrfeuks5BccUdRyxRVmIm3DivJaeKR3cKO42fHHX0qbQ+gLY9HhWm1NQpgLHZXG0pcPNQDZwfbJ/qqHtteJMexyFMR/tWXkPOtb37sLz/t7VTfo82wnS4jlpiMOSHwoLbIGOGMgAkDkBr8ag7SX+6W3tEG8MNl1tttoEKzyIGp66Hn5mkag3VgyryZAy5xsr9P0CKu2wFhZTbXLhjUJLiSRpp9we51/pqnWhqRdpq4zaggtHfV3soQgA5J9BjXyrbdlXotzy3AbxCa+zzjRStCv113NfKj4Ff2jhPWywOMtt78marDfoABn5msV23YEKTwEn9mMq9Tz+ea+mtvez2yHJukjBfbYEVoe+SfckfCvk69vO3CQ6+53F5wQfKn40VDCRuBOQM65qQsqa3M4xzxXhUUuNcbOMEDcFG41tEi2hzJ384xW2oQoz5BQ4jQg6Ec6Ul3iPrXyK+YHLNR0MqbkFvPI4xTiz/qAk6a60cL7OwwtIdkYJx3aKw3WoVsmugd9Lat0+eDQ3TtS0g89BTrzmbXIA6jJra1KqLGAR0H/H9qaJ1qWtsmoixk6VAczSrxrSoDTVXibl8recG+DgIVjH6/Rr1boKpZPEdbjtBO+pRVw6ZR2Vh9AQy7IwPvOEI1/sKelzjIeAJaDaNQlsYGffWuethpUthqIuPBQENj98n8fx1NDlKVw8k65zgcwOvpUN64BaSHHBg9M8qI7MbO3XaOe1HgNFDCj9q85kNto6kk/LzxSz6hrf0FQVQbBd76/hHGdMdnA0DaNSf/ngf01nW3dzcmXuShCtVOYJ6dfjr0rXNpJsbZvYpEC3EBiK1wm97Q+p89axfZ50G/tTZXfEfLn9YBNTVwD2jlv2tldpt++h90HtahotWTgNj4nPiTjpX0z9GVjbtFjiQd7fbjt4KsdTqT6ZzXz39HNpO0m3kR+agrbbcXNeONN4HP57lfRd7vLNgs76Qr7VtniOKGm4SNPyqr+FGb/TftR2t8W2IpBDRw4fFeax9FvMt8MMAE7wJ8s1JmTnbncHHyCtx5zITnnWibI7OM2SF9b3lTaGkZWUkjKjg4FG4YHtbss1aYkZhhJbkNNh9/Tlnp7c/epd42cctkVt9kBtsuBbaSdRodfhv/CtEXCF/wBinZKwszXWGw6VE531gEj1xjPrVUkpdu7fBZ1fhY4gPhgg/M0XmWMmvDXBncQnmrJ+FD5jWWQvOvPPlV62nsqmZUlnhEhZLqT+vOqfKRhC0g8jWnjqaFR3gnkBv7p188ipCFKU24EYOUr0/L50PfJacJHPlUmM+A9vN664OlbINIi7zbCkaAKXn25ULQ0HC6EcgCc0YUeLGQyy82jJJJcOKHvQVjOC0QPBWOlGBAICjmlXpQKTgqCfLSlSD6BsVi2MtDKxfZn1rPB1TkhprywDr8Ty6dTEidsY62hhmxQHmhyIicP59ayZu7BwYLe/jkrWnlXcgab4rnxprU4tw2ehYMGxwGSOS0Mgn4mpD22zQ7q3ENI/hFY85eHsYCj8agqmqUrLhyfM0ZRq/wC1m0rV0IZjnfbzkk0KsKUuyy0VD7UbiiP3aDpk+mar9tYn3R4N26NIlHoGUlf5VoGz/wBH/Yw3M2pK8qUAITffQMnm6sZHtk9c0swau30D7Iu2mHIuU0NhcohDRScjhIOd/wBDzHliqr9NF+U9LkxIpy048Mn+MYwAPKtZevlqYt/AQ42WN39m0k7g8tBjA8K+fvpMnfWFzdm5yhxW4AOg0x/xSns6ibLLYs8uA/McjtuSCN0uukcFkncLgx+M646AjPSrnMsPaoC3rcTMj7ywl5tQXnB0BxyXjn6+tZjeo5cVDez9m5DZ3VEjkBg//oLqRZLnGsYL7KriZeh+xkcJBx4kdNfzrTPSdavsbtApi8RrY4kNtOjhFxw4BPQAdCdST108BRfZ+J9X7UhtzHDmtFCSeRc0PP2xWVs7eMXGS4J9qQ2VgFtxp3DqHBrv5PMnAPua0i1XZO0dhbkwiTMgvfaI0CxyIPuM49DWVmLlTLxBjvxnXWyVP5LQA6ZODn03Kxm/25USW42MFGcpIHStjuyjaXzIKv2Z4imxkhaFjmB6He+NULaFpqUGpEd0LbWMpVjGPEHzq+HaeTK5jRTxO7nrXi2kEuBBA54B9KOz4pcOQO/5cjQaTH7O4HXG3ELHIjUZrr4swxnOd0jJ8KeWop1ZcI/lqO/3nCob+p1HIiu7xCd1ZKwfxE1ZJaJY3e9jP/nu/KlUHeCdFJ1pVAWJJFHdk7E/tHdBBjrbZGMuPOfhH9z5UAZaydM+wyPf4/oVd0XRiw2xtDclqNubjQYaA4kp0HLji1jXcA7mTzxpyrGqxp//AEm2Vjxm+0dtddxlSlyFt7/nuDkKm2fYvZNh5bdttUGRIbGVcUl0o9c8qxe6bbXmQ26ll50LcVuAjO+CT8unyoUq+TrQuXGZmL4q1AyFNk6udRnrg5GajKv03267RN2xHAhQmi2NMJebbQKBTttgmNlYQhfVtLmdPWsPd2ikHKluLcX0LmuKES7pIkE76j8aP4Xsa0jaDbt14uNcXII005CqPMuSpgwd/cGoOdc+XnzoJvadSfWvSHMHWrnBFqwTril6326GNw9mbdyR1K15x6DT51HBCjjIIHUEUIdeGmE4I61b9krXA7ky7PvPDIKYrAIJ9V9B7jPnRZgASG1SUMod+3UdBka+WK0DZqw7V21C5ttaZWgpwptTmMjnghWARV32T2rTZmeFbbXGtjGfvBIR7nQZPvmrpA2iau4yzeuM5/Ck7mD6A/5qLVYzRy/S2La6NrbZIdjoSOAHAoIaVnOjwOQgnTBJPnVduU60NlCYzraJCm95bSHeKG1eHEzrpg+Weua1qe23CnIdfedQvOVcEJJWD0WDnIoPcrpBSkhi0N4bG4HeGB+QAFKX2LGRKltSFhLKXDI/hAJz+vGokiFIdKzICEtjx0Pwqz3q/BKFpbdaabzq03y99TVSuE5Tw0V3OYHSt5UgM2KA93ToKZWBwij4VKWc75PWoTgP3s8jmrhG0LwnCuY0pVxXeJO7zpUEs0g7jKlJABA/tUWYsqWVnG8nCAfLJ/yaVKsmhqJId7a0re1SrIqEXFKfVk9N73pUqAacUd+uUqVNFeQcGulRNKlQHCogpwcd7c08M1tMSAxa+DHiggFG+pajlSjg8zSpVFXAm5oBSFK1PnUazS5KQvhyXmx/ChWBSpUqsccvM5qIW0vqKEgYCtaCTX1yS4p8hZTyz0pUqU7K9AEwAZ3QB6UIcJVzpUq2jMw7UU/fFKlTIx1PrSpUqA//2Q==" width="20" height="20" />
-                    <span>Darkagekao</span>
+                    <span>Sharith Nicolle Claros Cabrera</span>
                 </h1>
                 <div class="row">
                     <section>
@@ -30,7 +30,7 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -95,7 +95,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~0.65
+                            Average per day at ~0.55
                         </div>
                     </section>
                 </div>
@@ -918,10 +918,10 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-8.5, 8.934426229508198)">
+                            <g transform="translate(-8.5, 10.803278688524589)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.065573770491803 0,3.0655737704918034 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.0655737704918034 1.7,4.065573770491803 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.19672131147541 0,1.1967213114754098 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1967213114754098 1.7,2.19672131147541 z"/>
                             </g>
                             <g transform="translate(-10.2, 12)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -941,9 +941,9 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-3.4, 7.9016393442622945)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.098360655737705 0,1.098360655737705 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.098360655737705 1.7,2.098360655737705 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.098360655737705 0,1.098360655737705 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.098360655737705 1.7,2.098360655737705 z"/>
                             </g>
                             <g transform="translate(-5.1, 9)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -955,10 +955,10 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-8.5, 7.6557377049180335)">
+                            <g transform="translate(-8.5, 7.557377049180328)">
                                 <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.3442622950819665 0,4.3442622950819665 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.3442622950819665 1.7,5.3442622950819665 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.442622950819672 0,4.442622950819672 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.442622950819672 1.7,5.442622950819672 z"/>
                             </g>
                             <g transform="translate(-10.2, 12)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1089,6 +1089,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
